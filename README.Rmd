@@ -37,8 +37,11 @@ You can install the development version of pkgprj like so:
 install.packages("pak")
 pak::pak("Aidan-Mcgough-Silvia/package_project")
 ```
+```{r}
+library(pkgprj)
 
-
+survival_rate(titanic)
+```
 
 ## Example
 
