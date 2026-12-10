@@ -33,9 +33,9 @@ proportion of passengers who survived.
 
 You can install the development version of pkgprj like so:
 
-``` r
+``` {r}
 install.packages("pak")
-pak::pak("Aidan-Mcgough-Silvia/pkgprj")
+pak::pak("Aidan-Mcgough-Silvia/package_project")
 ```
 
 
@@ -45,7 +45,7 @@ pak::pak("Aidan-Mcgough-Silvia/pkgprj")
 This is a basic example which shows you how to solve a common problem:
 
 ```{r example}
-library(pkgprj)
+library(package_project)
 ## basic example code
 ```
 

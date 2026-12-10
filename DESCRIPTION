@@ -1,4 +1,4 @@
-Package: pkgprj
+Package: package_project
 Title: Titanic Survival Percentage
 Version: 0.1.0
 Authors@R: 
