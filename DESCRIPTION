@@ -2,7 +2,7 @@ Package: pkgprj
 Title: Titanic Survival Percentage
 Version: 0.1.0
 Authors@R: 
-    person(Aidan, McGough-Silvia, , amcgoughsilvia@bryant.edu, role = c("aut", "cre"))
+    person("Aidan"", "McGough-Silvia"", , "amcgoughsilvia@bryant.edu"", role = c("aut", "cre"))
 Description: The goal of Titanic Survival Percentage is to provide users with a dataset and functions that can be used to explore and analyze passenger survival during the Titanic disaster. The package includes information on 891 passengers, with variables such as age, sex, passenger class, ticket fare, and survival status. The main function, survival_rate(), calculates the proportion of passengers who survived using the survival information in the dataset. This allows users to quickly examine the overall survival rate and provides a starting point for further analysis of the factors that may have influenced passenger survival.
 License: MIT + file LICENSE
 Encoding: UTF-8
